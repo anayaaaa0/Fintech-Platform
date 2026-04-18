@@ -1,0 +1,74 @@
+.product-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(185, 153, 217, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(185, 153, 217, 0.25);
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.product-header h3 {
+  font-size: 18px;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.category-badge {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.details-overlay {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.product-card:hover .details-overlay {
+  opacity: 1;
+}
+
+.return-display {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--accent-color);
+  margin: 5px 0;
+}
+
+.liquidity, .min-investment {
+  font-size: 14px;
+  color: var(--text-color);
+  margin: 5px 0;
+  text-transform: capitalize;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.card-actions button {
+  flex: 1;
+}
+
+.card-actions a {
+  flex: 1;
+  text-decoration: none;
+}

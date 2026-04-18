@@ -1,0 +1,126 @@
+.recommendations-page {
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.recommendations-page h1 {
+  color: var(--text-color);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.no-profile {
+  text-align: center;
+  background: white;
+  padding: 60px 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(185, 153, 217, 0.15);
+}
+
+.no-profile h1 {
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+.no-profile p {
+  color: var(--text-color);
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.profile-indicator {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(185, 153, 217, 0.15);
+}
+
+.profile-indicator h3 {
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+.profile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background: var(--primary-color);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.match-count {
+  color: var(--text-color);
+  font-size: 16px;
+}
+
+.match-count strong {
+  color: var(--primary-color);
+  font-size: 20px;
+}
+
+.no-recommendations {
+  text-align: center;
+  background: white;
+  padding: 50px 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(185, 153, 217, 0.15);
+}
+
+.no-recommendations p {
+  color: var(--text-color);
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.recommendation-logic {
+  background: var(--secondary-color);
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.recommendation-logic h2 {
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+.recommendation-logic p {
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+.recommendation-logic ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.recommendation-logic li {
+  color: var(--text-color);
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+.recommendation-logic li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: bold;
+}

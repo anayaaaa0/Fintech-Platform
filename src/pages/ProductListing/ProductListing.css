@@ -1,0 +1,41 @@
+.product-listing-page h1 {
+  color: var(--text-color);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sort-section {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 8px rgba(185, 153, 217, 0.15);
+}
+
+.sort-section label {
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.sort-section select {
+  padding: 8px 12px;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  margin-bottom: 0;
+}
+
+.no-products {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(185, 153, 217, 0.15);
+}
+
+.no-products p {
+  color: var(--text-color);
+  font-size: 16px;
+}
